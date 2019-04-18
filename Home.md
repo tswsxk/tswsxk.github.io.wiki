@@ -1,5 +1,4 @@
-# My Notebook
 
 ## Gallery
 
-[gitignore]()
+[gitignore](https://github.com/tswsxk/tswsxk.github.io/wiki/gitignore)
