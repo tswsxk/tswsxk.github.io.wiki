@@ -26,7 +26,7 @@
 ### 设置
 
 ### 导出
-如果工作空间是 `ProPhotoRGB - 16位/通道` 的照片，导出时需要注意导出方式，如果以 `文件 > 存储为 > *.jpeg` 转为JPEG文件，会导致极为严重的[色偏问题](https://github.com/tswsxk/tswsxk.github.io/wiki/_new#%E4%BF%AE%E5%AE%8C%E5%9B%BE%E5%AF%BC%E5%87%BA%E7%9A%84%E7%85%A7%E7%89%87%E8%89%B2%E5%BD%A9%E8%89%B2%E5%81%8F%E6%9E%81%E4%B8%BA%E4%B8%A5%E9%87%8D)。正确的导出姿势是 `文件 > 导出 > 存储为 Web 所用格式（旧版）...`（快捷键 Alt+Shift+Ctrl+S）。
+如果工作空间是 `ProPhotoRGB - 16位/通道` 的照片，导出时需要注意导出方式，如果以 `文件 > 存储为 > *.jpeg` 转为JPEG文件，会导致极为严重的[色偏问题](https://github.com/tswsxk/tswsxk.github.io/wiki/Photography#%E4%BF%AE%E5%AE%8C%E5%9B%BE%E5%AF%BC%E5%87%BA%E7%9A%84%E7%85%A7%E7%89%87%E8%89%B2%E5%BD%A9%E8%89%B2%E5%81%8F%E6%9E%81%E4%B8%BA%E4%B8%A5%E9%87%8D)。正确的导出姿势是 `文件 > 导出 > 存储为 Web 所用格式（旧版）...`（快捷键 Alt+Shift+Ctrl+S）。
 
 一般网络分享照片的 `max(W, H)` 设置在 `1600~3000` 即可，建议 1600。
 
