@@ -15,3 +15,8 @@ ii.	Educational theories have converged that students learn and forget knowledge
 a)	一句话概括自己的模型
 b)	两三句话简单介绍自己的模型
 4.	实验结果验证了我们的结论
+
+
+# Quick Notes
+
+少用can，
