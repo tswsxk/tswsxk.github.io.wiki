@@ -73,7 +73,7 @@ ACM authors may choose among several rights management options:
 Camera Ready 提交之前记得和各位作者确认一下作者信息
 
 ### Camera Ready
-- [ ] 跟师兄们确认一下是不是九页
+- [x] 跟师兄们确认一下是不是九页;是九页
 
 
 ### 其它
