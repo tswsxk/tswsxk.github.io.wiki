@@ -20,3 +20,15 @@ b)	两三句话简单介绍自己的模型
 # Quick Notes
 
 少用can，
+
+# KDD 投稿注意事项
+
+## 一般
+
+## 特殊的
+### 题目修改
+- [x] 把题目修改为 "Exploiting Cognitive Structure for Adaptive Learning Recommender Systems "
+
+### 确认作者信息
+Camera Ready 提交之前记得和各位作者确认一下作者信息
+
