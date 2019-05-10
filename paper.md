@@ -26,7 +26,14 @@ b)	两三句话简单介绍自己的模型
 Todo List:
 - [ ] Camera Ready: 问一下阴神强化部分，把前面的描述再修改一下
 - [ ] 根据guidance添加信息 http://www.scomminc.com/pp/acmsig/kdd.htm
-- [ ] id号
+- [x] id号 rt1739o
+- [ ] 发邮件确认是否可以修改题目
+- [ ] 和作者们确认单位信息
+- [ ] 使用新模板
+- [ ] e-right confirm，获取DOI号等
+- [ ] 根据指南完成最后的修改
+- [ ] 提交camera ready
+
 
 邮件列表：
 
