@@ -21,9 +21,30 @@ b)	两三句话简单介绍自己的模型
 
 少用can，
 
-# KDD 投稿注意事项
+# KDD 注意事项
+
+Todo List:
+- [ ] Camera Ready: 问一下阴神强化部分，把前面的描述再修改一下
+
+邮件列表：
+
+- [x] 论文接受通知：
+- [x] review意见及分数反馈
+- [ ]
+- [ ]
+
 
 ## 一般
+
+### 作者权力确认
+
+ACM authors may choose among several rights management options:
+
+* Authors who want ACM to manage the rights and permissions associated with their work, which includes defending against improper use by third parties, can use ACM's traditional copyright transfer agreement.
+* Authors who prefer to retain copyright of their work can sign an exclusive licensing agreement, which gives ACM the right but not the obligation to defend the work against improper use by third parties.
+* Authors who wish to retain all rights to their work can choose ACM's author-pays option, which allows for perpetual open access of the article through the ACM Digital Library. Authors choosing the author-pays option can choose an appropriate Creative Commons License such as CC-BY or CC0, give ACM non-exclusive permission to publish, sign ACM's exclusive licensing agreement, or sign ACM's traditional copyright transfer agreement.
+
+
 
 ## 特殊的
 ### 题目修改
