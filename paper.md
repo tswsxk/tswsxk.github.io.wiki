@@ -35,6 +35,18 @@ Todo List:
 
 
 ## 一般
+### 提交
+
+**Camera Ready submission. Deadline: May 17th, 2019.**
+
+- [ ] You will soon be contacted by ACM/Sheridan with instructions about submitting the camera-ready version of your paper to be included in the ACM digital library. The instructions include preparation of the paper/formatting and (important) how to complete/upload your electronic copyright permission form. All authors and speakers are expected to submit their final version (and any related files) by the deadline in order to guarantee official publication in the KDD proceedings.
+这个是和“ACM - Submission Reminder, ID ”相关的
+
+- [ ] 这个好像是可选的，不想做哈哈 Promotional video for all accepted papers. Deadline June 2nd, 2019. In addition, you are expected to produce a promotional video (2-3 minutes long) for your paper, which will become part of the KDD 2019 YouTube channel. We encourage you to get started earlier. More information to come.
+
+### 作者注册
+- [ ] 改完camera ready以后问一下淇哥能不能去,注册地址 https://www.kdd.org/kdd2019/attending/registration
+
 
 ### 作者权力确认
 
@@ -52,4 +64,11 @@ ACM authors may choose among several rights management options:
 
 ### 确认作者信息
 Camera Ready 提交之前记得和各位作者确认一下作者信息
+
+### Camera Ready
+- [ ] 跟师兄们确认一下是不是九页
+
+
+### 其它
+This year the selection process was very competitive, ~1200 papers were submitted to the Research track, of which ~110 were accepted for oral presentation and ~60 were accepted as posters. Each paper was assigned to at least three Program Committee members to review and to one Senior Program Committee member who moderated the review discussion phase and provided an extra level of reviewing as needed.
 
