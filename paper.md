@@ -25,8 +25,8 @@ b)	两三句话简单介绍自己的模型
 
 Todo List:
 - [ ] Camera Ready: 问一下阴神强化部分，把前面的描述再修改一下
-- [] 根据guidance添加信息 http://www.scomminc.com/pp/acmsig/kdd.htm
-- [] id号
+- [ ] 根据guidance添加信息 http://www.scomminc.com/pp/acmsig/kdd.htm
+- [ ] id号
 
 邮件列表：
 
