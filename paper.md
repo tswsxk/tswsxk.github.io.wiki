@@ -30,9 +30,8 @@ Todo List:
 
 - [x] 论文接受通知：notification for paper
 - [x] review意见及分数反馈：Resending the reviews with scores for your KDD
-- [x] 提交注意事项：ACM - Submission Reminder, ID 
 - [x] 作者权力确认：ACM Rights Management
-
+- [x] 提交注意事项：ACM - Submission Reminder, ID 
 
 ## 一般
 ### 提交
