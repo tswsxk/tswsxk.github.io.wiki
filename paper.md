@@ -26,8 +26,8 @@ b)	两三句话简单介绍自己的模型
 Todo List:
 - [x] 问一下阴神强化部分，把前面的描述再修改一下
 - [x] id号 rt1739o
-- [ ] 发邮件确认是否可以修改题目 
-- [ ] 和作者们确认单位信息
+- [ ] 发邮件确认是否可以修改题目，没有收到回复目前
+- [x] 和作者们确认单位信息，传仁老师修改了单位
 - [ ] 使用新模板
 - [ ] e-right confirm，获取DOI号等 https://cms.acm.org/oa.cfm?confID=020500091C05040C030C&proceedingID=0105010100&paperID=020108&sequence=1
 - [ ] 根据指南完成最后的修改 http://www.scomminc.com/pp/acmsig/kdd.htm，特别注意license的三个的不同
