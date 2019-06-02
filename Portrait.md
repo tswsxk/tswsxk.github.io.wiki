@@ -12,4 +12,4 @@
 
 ## Reference
 
-[职业修图师的建议｜人像修图基本工作流程](https://zhuanlan.zhihu.com/p/27690583)
+1. [职业修图师的建议｜人像修图基本工作流程](https://zhuanlan.zhihu.com/p/27690583)
